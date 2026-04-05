@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh Mart - Your premium online grocery store. Browse fresh fruits, vegetables, dairy, bakery items, and more.">
+  <title>Fresh Mart — Online Grocery Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#products" class="logo">
+        <span class="logo-icon">🛒</span>
+        <span class="logo-text">Fresh<span class="logo-accent">Mart</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#products" class="nav-link active" data-page="products" id="nav-products">
+          <span class="nav-icon">🏪</span> Shop
+        </a>
+        <a href="#cart" class="nav-link" data-page="cart" id="nav-cart">
+          <span class="nav-icon">🛒</span> Cart
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <a href="#orders" class="nav-link" data-page="orders" id="nav-orders">
+          <span class="nav-icon">📦</span> Orders
+        </a>
+        <a href="#account" class="nav-link" data-page="account" id="nav-account">
+          <span class="nav-icon">👤</span> <span id="nav-user-name">Account</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Fresh Groceries<br><span class="hero-accent">Delivered to You</span></h1>
+      <p class="hero-subtitle">Premium quality produce, dairy, bakery and more — handpicked for your kitchen.</p>
+      <a href="#products" class="hero-btn" id="hero-shop-btn">Start Shopping →</a>
+    </div>
+    <div class="hero-emojis">
+      <span class="float-emoji e1">🥑</span>
+      <span class="float-emoji e2">🍊</span>
+      <span class="float-emoji e3">🥖</span>
+      <span class="float-emoji e4">🧀</span>
+      <span class="float-emoji e5">🍇</span>
+      <span class="float-emoji e6">🥕</span>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content" id="main-content">
+
+    <!-- Products Page -->
+    <section class="page" id="page-products">
+      <div class="section-header">
+        <h2 class="section-title">Shop Groceries</h2>
+        <div class="search-bar">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search products..." autocomplete="off">
+        </div>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="categories" id="categories-container">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="empty-state hidden" id="no-products">
+        <span class="empty-icon">🔍</span>
+        <h3>No products found</h3>
+        <p>Try a different search or category</p>
+      </div>
+    </section>
+
+    <!-- Cart Page -->
+    <section class="page hidden" id="page-cart">
+      <div class="section-header">
+        <h2 class="section-title">Your Cart</h2>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items" id="cart-items">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="cart-summary" id="cart-summary">
+          <h3 class="summary-title">Order Summary</h3>
+          <div class="summary-row">
+            <span>Items</span>
+            <span id="summary-items">0</span>
+          </div>
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="summary-subtotal">₹0</span>
+          </div>
+          <div class="summary-row">
+            <span>Delivery</span>
+            <span class="free-delivery">FREE</span>
+          </div>
+          <div class="summary-divider"></div>
+          <div class="summary-row total">
+            <span>Total</span>
+            <span id="summary-total">₹0</span>
+          </div>
+          <button class="checkout-btn" id="checkout-btn" onclick="placeOrder()">
+            Place Order 🎉
+          </button>
+          <button class="clear-cart-btn" id="clear-cart-btn" onclick="clearCart()">
+            Clear Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="empty-state hidden" id="empty-cart">
+        <span class="empty-icon">🛒</span>
+        <h3>Your cart is empty</h3>
+        <p>Browse our fresh products and add items to your cart</p>
+        <a href="#products" class="hero-btn" style="margin-top: 1rem;">Go Shopping</a>
+      </div>
+    </section>
+
+    <!-- Orders Page -->
+    <section class="page hidden" id="page-orders">
+      <div class="section-header">
+        <h2 class="section-title">Your Orders</h2>
+      </div>
+
+      <div class="orders-list" id="orders-list">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="empty-state hidden" id="empty-orders">
+        <span class="empty-icon">📦</span>
+        <h3>No orders yet</h3>
+        <p>Place your first order to see it here</p>
+        <a href="#products" class="hero-btn" style="margin-top: 1rem;">Start Shopping</a>
+      </div>
+    </section>
+
+    <!-- Account / Auth Page -->
+    <section class="page hidden" id="page-account">
+      <div class="auth-container">
+        <!-- Login/Register Card -->
+        <div class="auth-card" id="auth-card">
+          <div class="auth-tabs">
+            <button class="auth-tab active" id="tab-login" onclick="switchAuthTab('login')">Login</button>
+            <button class="auth-tab" id="tab-register" onclick="switchAuthTab('register')">Register</button>
+          </div>
+
+          <!-- Login Form -->
+          <form class="auth-form" id="form-login" onsubmit="handleLogin(event)">
+            <h2 class="auth-title">Welcome Back 👋</h2>
+            <p class="auth-subtitle">Login with your email or phone number</p>
+
+            <div class="input-group">
+              <label class="input-label">Email or Phone Number</label>
+              <input type="text" class="auth-input" id="login-identifier" placeholder="Enter email or phone" required autocomplete="off">
+            </div>
+
+            <button type="submit" class="hero-btn auth-submit" id="login-btn">Login →</button>
+
+            <p class="auth-switch">Don't have an account? <a href="#" onclick="switchAuthTab('register'); return false;">Register here</a></p>
+          </form>
+
+          <!-- Register Form -->
+          <form class="auth-form hidden" id="form-register" onsubmit="handleRegister(event)">
+            <h2 class="auth-title">Create Account 🎉</h2>
+            <p class="auth-subtitle">Sign up with your email or phone number</p>
+
+            <div class="input-group">
+              <label class="input-label">Full Name</label>
+              <input type="text" class="auth-input" id="register-name" placeholder="Your full name" required autocomplete="off">
+            </div>
+
+            <div class="input-group">
+              <label class="input-label">Register with</label>
+              <div class="auth-toggle">
+                <button type="button" class="toggle-btn active" id="toggle-email" onclick="toggleRegisterMethod('email')">📧 Email</button>
+                <button type="button" class="toggle-btn" id="toggle-phone" onclick="toggleRegisterMethod('phone')">📱 Phone</button>
+              </div>
+            </div>
+
+            <div class="input-group" id="register-email-group">
+              <label class="input-label">Email Address</label>
+              <input type="email" class="auth-input" id="register-email" placeholder="you@example.com" autocomplete="off">
+            </div>
+
+            <div class="input-group hidden" id="register-phone-group">
+              <label class="input-label">Phone Number</label>
+              <input type="tel" class="auth-input" id="register-phone" placeholder="+91 9876543210" autocomplete="off">
+            </div>
+
+            <button type="submit" class="hero-btn auth-submit" id="register-btn">Create Account →</button>
+
+            <p class="auth-switch">Already have an account? <a href="#" onclick="switchAuthTab('login'); return false;">Login here</a></p>
+          </form>
+        </div>
+
+        <!-- User Profile Card (shown when logged in) -->
+        <div class="auth-card hidden" id="profile-card">
+          <div class="profile-header">
+            <div class="profile-avatar" id="profile-avatar">👤</div>
+            <h2 class="auth-title" id="profile-name">User</h2>
+            <p class="auth-subtitle" id="profile-contact">contact</p>
+          </div>
+          <div class="profile-info">
+            <div class="profile-stat">
+              <span class="stat-icon">📅</span>
+              <span>Member since <span id="profile-joined">-</span></span>
+            </div>
+          </div>
+          <button class="hero-btn auth-submit" onclick="handleLogout()" style="background: linear-gradient(135deg, #f87171, #dc2626);">Logout</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Order Success Modal -->
+  <div class="modal-overlay hidden" id="order-modal">
+    <div class="modal-content">
+      <span class="modal-icon">🎉</span>
+      <h2 class="modal-title">Order Placed!</h2>
+      <p class="modal-text" id="modal-order-text">Your order has been confirmed.</p>
+      <button class="hero-btn" onclick="closeModal()">Continue Shopping</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 FreshMart — Premium Grocery Delivery</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

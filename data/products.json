@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Bananas",
+    "category": "Fruits",
+    "price": 40,
+    "unit": "1 dozen",
+    "image": "🍌",
+    "description": "Fresh organic bananas, naturally ripened and rich in potassium.",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Red Apples",
+    "category": "Fruits",
+    "price": 180,
+    "unit": "1 kg",
+    "image": "🍎",
+    "description": "Crisp and juicy red apples, perfect for snacking or baking.",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Fresh Strawberries",
+    "category": "Fruits",
+    "price": 120,
+    "unit": "250 g",
+    "image": "🍓",
+    "description": "Sweet and fragrant strawberries, hand-picked for quality.",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Baby Spinach",
+    "category": "Vegetables",
+    "price": 60,
+    "unit": "200 g",
+    "image": "🥬",
+    "description": "Tender baby spinach leaves, washed and ready to use.",
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Roma Tomatoes",
+    "category": "Vegetables",
+    "price": 45,
+    "unit": "500 g",
+    "image": "🍅",
+    "description": "Vine-ripened roma tomatoes, ideal for salads and sauces.",
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "Fresh Broccoli",
+    "category": "Vegetables",
+    "price": 70,
+    "unit": "1 head",
+    "image": "🥦",
+    "description": "Crisp green broccoli florets, packed with vitamins.",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Whole Milk",
+    "category": "Dairy",
+    "price": 65,
+    "unit": "1 liter",
+    "image": "🥛",
+    "description": "Farm-fresh whole milk, pasteurized and homogenized.",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Greek Yogurt",
+    "category": "Dairy",
+    "price": 90,
+    "unit": "400 g",
+    "image": "🫙",
+    "description": "Thick and creamy Greek yogurt, high in protein.",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Cheddar Cheese",
+    "category": "Dairy",
+    "price": 220,
+    "unit": "200 g",
+    "image": "🧀",
+    "description": "Aged sharp cheddar cheese with a rich, bold flavor.",
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "Sourdough Bread",
+    "category": "Bakery",
+    "price": 85,
+    "unit": "1 loaf",
+    "image": "🍞",
+    "description": "Artisan sourdough bread with a crispy crust and tangy flavor.",
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "name": "Chocolate Croissants",
+    "category": "Bakery",
+    "price": 150,
+    "unit": "4 pcs",
+    "image": "🥐",
+    "description": "Buttery, flaky croissants filled with rich dark chocolate.",
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "name": "Orange Juice",
+    "category": "Beverages",
+    "price": 110,
+    "unit": "1 liter",
+    "image": "🧃",
+    "description": "100% freshly squeezed orange juice, no added sugar.",
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "name": "Green Tea",
+    "category": "Beverages",
+    "price": 95,
+    "unit": "25 bags",
+    "image": "🍵",
+    "description": "Premium Japanese green tea bags, rich in antioxidants.",
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "name": "Mixed Nuts",
+    "category": "Snacks",
+    "price": 250,
+    "unit": "300 g",
+    "image": "🥜",
+    "description": "Roasted and salted premium mixed nuts - almonds, cashews, and walnuts.",
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "name": "Dark Chocolate",
+    "category": "Snacks",
+    "price": 130,
+    "unit": "100 g",
+    "image": "🍫",
+    "description": "72% cocoa dark chocolate, smooth and intensely flavored.",
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "name": "Farm Eggs",
+    "category": "Dairy",
+    "price": 75,
+    "unit": "12 pcs",
+    "image": "🥚",
+    "description": "Free-range farm eggs, rich in flavor and nutrition.",
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "name": "Fresh Mangoes",
+    "category": "Fruits",
+    "price": 200,
+    "unit": "1 kg",
+    "image": "🥭",
+    "description": "Alphonso mangoes, sweet and aromatic, the king of fruits.",
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "name": "Grapes (Green)",
+    "category": "Fruits",
+    "price": 95,
+    "unit": "500 g",
+    "image": "🍇",
+    "description": "Seedless green grapes, fresh and perfectly sweet.",
+    "inStock": true
+  },
+  {
+    "id": 19,
+    "name": "Watermelon",
+    "category": "Fruits",
+    "price": 55,
+    "unit": "1 kg",
+    "image": "🍉",
+    "description": "Juicy, refreshing watermelon — perfect for hot summer days.",
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "name": "Pomegranate",
+    "category": "Fruits",
+    "price": 160,
+    "unit": "1 kg",
+    "image": "🫐",
+    "description": "Ruby-red pomegranate seeds bursting with antioxidants.",
+    "inStock": true
+  },
+  {
+    "id": 21,
+    "name": "Pineapple",
+    "category": "Fruits",
+    "price": 70,
+    "unit": "1 pc",
+    "image": "🍍",
+    "description": "Tropical pineapple, tangy-sweet and rich in vitamin C.",
+    "inStock": true
+  },
+  {
+    "id": 22,
+    "name": "Lemons",
+    "category": "Fruits",
+    "price": 30,
+    "unit": "500 g",
+    "image": "🍋",
+    "description": "Fresh juicy lemons, essential for every kitchen.",
+    "inStock": true
+  },
+  {
+    "id": 23,
+    "name": "Carrots",
+    "category": "Vegetables",
+    "price": 35,
+    "unit": "500 g",
+    "image": "🥕",
+    "description": "Crunchy orange carrots, great raw or cooked.",
+    "inStock": true
+  },
+  {
+    "id": 24,
+    "name": "Potatoes",
+    "category": "Vegetables",
+    "price": 30,
+    "unit": "1 kg",
+    "image": "🥔",
+    "description": "Versatile potatoes for curries, fries, and more.",
+    "inStock": true
+  },
+  {
+    "id": 25,
+    "name": "Onions",
+    "category": "Vegetables",
+    "price": 40,
+    "unit": "1 kg",
+    "image": "🧅",
+    "description": "Fresh onions — the base of every great dish.",
+    "inStock": true
+  },
+  {
+    "id": 26,
+    "name": "Bell Peppers (Mixed)",
+    "category": "Vegetables",
+    "price": 120,
+    "unit": "500 g",
+    "image": "🫑",
+    "description": "Colorful red, yellow, and green bell peppers for salads and stir-fries.",
+    "inStock": true
+  },
+  {
+    "id": 27,
+    "name": "Fresh Corn",
+    "category": "Vegetables",
+    "price": 50,
+    "unit": "4 pcs",
+    "image": "🌽",
+    "description": "Sweet corn on the cob, perfect for grilling or boiling.",
+    "inStock": true
+  },
+  {
+    "id": 28,
+    "name": "Mushrooms",
+    "category": "Vegetables",
+    "price": 80,
+    "unit": "200 g",
+    "image": "🍄",
+    "description": "Fresh button mushrooms, earthy and delicious.",
+    "inStock": true
+  },
+  {
+    "id": 29,
+    "name": "Cucumber",
+    "category": "Vegetables",
+    "price": 25,
+    "unit": "500 g",
+    "image": "🥒",
+    "description": "Cool, crisp cucumbers — refreshing in salads and raitas.",
+    "inStock": true
+  },
+  {
+    "id": 30,
+    "name": "Basmati Rice",
+    "category": "Grains & Staples",
+    "price": 180,
+    "unit": "1 kg",
+    "image": "🍚",
+    "description": "Premium aged basmati rice with long, fragrant grains.",
+    "inStock": true
+  },
+  {
+    "id": 31,
+    "name": "Whole Wheat Flour",
+    "category": "Grains & Staples",
+    "price": 55,
+    "unit": "1 kg",
+    "image": "🌾",
+    "description": "Stone-ground whole wheat atta for fresh rotis.",
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "name": "Olive Oil",
+    "category": "Grains & Staples",
+    "price": 350,
+    "unit": "500 ml",
+    "image": "🫒",
+    "description": "Extra virgin olive oil, cold-pressed for maximum flavor.",
+    "inStock": true
+  },
+  {
+    "id": 33,
+    "name": "Chicken Breast",
+    "category": "Meat & Seafood",
+    "price": 280,
+    "unit": "500 g",
+    "image": "🍗",
+    "description": "Boneless chicken breast, lean and protein-rich.",
+    "inStock": true
+  },
+  {
+    "id": 34,
+    "name": "Fresh Salmon",
+    "category": "Meat & Seafood",
+    "price": 650,
+    "unit": "500 g",
+    "image": "🐟",
+    "description": "Premium Atlantic salmon fillet, rich in omega-3.",
+    "inStock": true
+  },
+  {
+    "id": 35,
+    "name": "Prawns",
+    "category": "Meat & Seafood",
+    "price": 420,
+    "unit": "500 g",
+    "image": "🦐",
+    "description": "Fresh tiger prawns, cleaned and ready to cook.",
+    "inStock": true
+  },
+  {
+    "id": 36,
+    "name": "Frozen Peas",
+    "category": "Frozen",
+    "price": 60,
+    "unit": "500 g",
+    "image": "🫛",
+    "description": "Flash-frozen green peas, retaining freshness and nutrition.",
+    "inStock": true
+  },
+  {
+    "id": 37,
+    "name": "Ice Cream (Vanilla)",
+    "category": "Frozen",
+    "price": 190,
+    "unit": "500 ml",
+    "image": "🍦",
+    "description": "Creamy vanilla bean ice cream, made with real vanilla.",
+    "inStock": true
+  },
+  {
+    "id": 38,
+    "name": "Honey",
+    "category": "Grains & Staples",
+    "price": 280,
+    "unit": "500 g",
+    "image": "🍯",
+    "description": "Raw organic honey, unprocessed and naturally sweet.",
+    "inStock": true
+  },
+  {
+    "id": 39,
+    "name": "Pasta (Penne)",
+    "category": "Grains & Staples",
+    "price": 95,
+    "unit": "500 g",
+    "image": "🍝",
+    "description": "Durum wheat penne pasta, cooks perfectly al dente.",
+    "inStock": true
+  },
+  {
+    "id": 40,
+    "name": "Butter",
+    "category": "Dairy",
+    "price": 55,
+    "unit": "100 g",
+    "image": "🧈",
+    "description": "Creamy unsalted butter, perfect for cooking and baking.",
+    "inStock": true
+  }
+]
